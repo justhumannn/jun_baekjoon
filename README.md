@@ -1,2 +1,1 @@
-# test
-This is an auto push repository for Baekjoon Online Judge created with [BaekjoonHub](https://github.com/BaekjoonHub/BaekjoonHub).
+개인적으로 푸는 백준 코드가 올라가는 저장소입니다
